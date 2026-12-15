@@ -68,11 +68,11 @@ In the autonomous shelf clearing experiment, the robot completed 106 of 117 pick
 ---
 ### Publications and Links
 
-Paper and Figures 1–3, 5 and 6 by Andrew SaLoutos et al., [Towards Robust Autonomous Grasping with Reflexes Using High-Bandwidth Sensing and Actuation](https://arxiv.org/html/2209.11367v2) (ICRA 2023). Reproduced under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Select a figure to open the original. Figures 2 and 3 use PNG previews.
+Below is the paper we published at ICRA 2023. The figures above are from the paper by Andrew SaLoutos et al. ([arXiv](https://arxiv.org/abs/2209.11367)).
 
-<a href="{{ site.baseurl }}/assets/papers/2209.11367.pdf" download>Download the paper (PDF, 17 MB)</a> · [Open PDF]({{ site.baseurl }}/assets/papers/2209.11367.pdf) · [arXiv](https://arxiv.org/abs/2209.11367)
+<iframe src="https://docs.google.com/gview?embedded=true&amp;url=https%3A%2F%2Fmenglongguo.github.io%2Fwebsite%2Fassets%2Fpapers%2F2209.11367.pdf" title="ICRA 2023 paper" width="100%" height="650" style="border:0;"></iframe>
 
-<iframe src="{{ site.baseurl }}/assets/papers/2209.11367.pdf" title="Towards Robust Autonomous Grasping with Reflexes" width="100%" height="650" loading="lazy"></iframe>
+[Download Paper (PDF)]({{ site.baseurl }}/assets/papers/2209.11367.pdf)
 
 - [Design of a Multimodal Fingertip Sensor for Dynamic Manipulation (ICRA 2023)](https://arxiv.org/abs/2209.11368) — [PDF](https://arxiv.org/pdf/2209.11368)
 - [MIT News: Speedy robo-gripper reflexively organizes cluttered spaces](https://news.mit.edu/2023/speedy-robo-gripper-reflexively-organizes-spaces-0427)
