@@ -1,6 +1,6 @@
 ---
 title: Fingertip Sensor for Haptic Manipulation
-year: Spring 21  - Present
+year: Spring 21  - Spring 22
 order: 105
 stlwv2_models: yes
 type: research

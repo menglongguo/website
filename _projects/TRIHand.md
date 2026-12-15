@@ -1,6 +1,6 @@
 ---
 title: Robotic Hand for Human-like Tasks
-year: Spring 21  - Present
+year: Spring 21  - Spring 22
 order: 106
 stlwv2_models: yes
 type: research
