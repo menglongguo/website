@@ -58,6 +58,13 @@ In the autonomous shelf clearing experiment, the robot successfully picked and p
 ---
 ### Publications and Links
 
+The full reflexive grasping paper is available below:
+
+<iframe src="https://arxiv.org/pdf/2209.11367" title="Towards Robust Autonomous Grasping with Reflexes" width="100%" height="650" loading="lazy"></iframe>
+
+[Open or download the paper (PDF)](https://arxiv.org/pdf/2209.11367)
+
+
 - [Towards Robust Autonomous Grasping with Reflexes Using High-Bandwidth Sensing and Actuation (ICRA 2023)](https://arxiv.org/abs/2209.11367) — [PDF](https://arxiv.org/pdf/2209.11367)
 - [Design of a Multimodal Fingertip Sensor for Dynamic Manipulation (ICRA 2023)](https://arxiv.org/abs/2209.11368) — [PDF](https://arxiv.org/pdf/2209.11368)
 - [MIT News: Speedy robo-gripper reflexively organizes cluttered spaces](https://news.mit.edu/2023/speedy-robo-gripper-reflexively-organizes-spaces-0427)
