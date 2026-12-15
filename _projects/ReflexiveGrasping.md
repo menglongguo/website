@@ -9,9 +9,11 @@ Alongside my main research project (the Robotic Hand), I worked with Andrew SaLo
 The motivation of the project was to use high-frequency sensing and actuation to make robotic grasping more robust in cluttered environments.
 My work focused primarily on the design, manufacturing, training, and integration of the fingertip sensor.
 
+<a href="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-1.png"><img src="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-1.png" alt="Figure 1. The arm and gripper picking up an apple and approaching a cluttered shelf." width="650" style="max-width: 100%; height: auto;"/></a>
+
 Below is a real-time demonstration of autonomous decluttering. The reflexes operate without continuous visual feedback during the grasp.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/f8Coo02Jvdg?start=75" title="Autonomous decluttering" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" style="max-width: 100%; height: auto; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/f8Coo02Jvdg?start=75" title="Autonomous decluttering" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 The work was published at ICRA 2023 after I graduated from MIT in Spring 2022 and started working at Intuitive Surgical. It was also featured in [MIT News](https://news.mit.edu/2023/speedy-robo-gripper-reflexively-organizes-spaces-0427).
 
@@ -20,30 +22,38 @@ The work was published at ICRA 2023 after I graduated from MIT in Spring 2022 an
 
 The spherical design was developed to increase the sensing area compared to the earlier hemispherical sensor. In addition to estimating contact location and 3-axis forces, the sensor measures proximity in 3 directions at up to 200 Hz. This allows the fingers to react both before and after contact.
 
-<img src="/website/assets/images/43Sphere1.JPG" alt="Spherical sensor prototype" width="650"/>
-<img src="/website/assets/images/43Sphere3.jpg" alt="Spherical sensor development" width="650"/>
+<a href="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-3.pdf"><img src="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-3.png" alt="Figure 3. Finger joint axes, contact surfaces and proximity sensing directions in the baseline and reflex grasp poses." width="650" style="max-width: 100%; height: auto;"/></a>
+
+<img src="/website/assets/images/43Sphere1.JPG" alt="Spherical sensor prototype" width="650" style="max-width: 100%; height: auto;"/>
+<img src="/website/assets/images/43Sphere3.jpg" alt="Spherical sensor development" width="650" style="max-width: 100%; height: auto;"/>
 
 For more details on the design iterations and troubleshooting, see my [Fingertip Sensor project]({{ site.baseurl }}/projects/FingertipSensor/).
 
 ---
 ### Reflexive Grasping
 
-The challenge we were trying to solve was the last centimeter of a grasp, where the object can move or become occluded by the fingers. Our system separates the planner (<1 Hz) from the reflex controller (>300 Hz).
+The challenge we were trying to solve was the last centimeter of a grasp, where the object can move or become occluded by the fingers. Our system separates the planner (&lt;1 Hz) from the reflex controller (&gt;300 Hz).
+
+<a href="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-2.pdf"><img src="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-2.png" alt="Figure 2. The reflex controller uses force and proximity feedback independently of the slower vision planner." width="650" style="max-width: 100%; height: auto;"/></a>
 
 The platform uses a 7 DOF arm and two cable-driven fingers (4 DOF each). The gripper weighs approximately 1.2 kg.
 
 The proximity sensors allow the fingers to avoid obstacles and follow the object's contour. Once contact is made, the tactile sensors allow the controller to estimate the object's position and decide whether to pull it in, reposition the fingertips, or wrap around it.
 
-[See the hardware and control diagrams (Figures 2–4)](https://arxiv.org/html/2209.11367v2).
+[Reflex controller flowchart (Figure 4)](https://arxiv.org/html/2209.11367v2#S4.F4)
 
 Below is a demonstration of rapid re-grasping using contact information, slowed down to 1/8 of the actual speed.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zCNUWmhFmEU" title="Rapid re-grasping" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" style="max-width: 100%; height: auto; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/zCNUWmhFmEU" title="Rapid re-grasping" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 ### Experimental Results
 
+<a href="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-5.png"><img src="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-5.png" alt="Figure 5. Cup on a 12.5 mm grid, kitchen objects and the shelf used for the clearing experiment." width="650" style="max-width: 100%; height: auto;"/></a>
+
 We tested the gripper by moving a cup along a grid while keeping the commanded grasp location fixed. The area over which the robot could successfully grasp the cup increased as reflexes were added.
+
+<a href="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-6.png"><img src="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-6.png" alt="Figure 6. Successful cup positions expand from the gray baseline to the blue partial-reflex and green full-reflex regions." width="650" style="max-width: 100%; height: auto;"/></a>
 
 | Controller | Successful grasp area |
 | --- | ---: |
@@ -51,21 +61,19 @@ We tested the gripper by moving a cup along a grid while keeping the commanded g
 | Partial reflexes | 14,530 mm² |
 | Full reflexes | 17,500 mm² |
 
-The full controller increased the successful grasp area by 55.6%. [See Figure 6 in the paper](https://arxiv.org/html/2209.11367v2#S5).
+The full controller increased the successful grasp area by 55.6%.
 
-In the autonomous shelf clearing experiment, the robot successfully picked and placed 106 of 117 objects (90.6%), averaging 7.1 seconds per successful pick-and-place. The bowl was the most challenging object (68% success). Vision was used to identify the initial target location, but not to correct the grasp in real time.
+In the autonomous shelf clearing experiment, the robot completed 106 of 117 pick-and-place attempts (90.6%), averaging 7.1 seconds per successful pick-and-place. The bowl was the most challenging object (68% success). Vision was used to identify the initial target location, but not to correct the grasp in real time.
 
 ---
 ### Publications and Links
 
-The full reflexive grasping paper is available below:
+Paper and Figures 1–3, 5 and 6 by Andrew SaLoutos et al., [Towards Robust Autonomous Grasping with Reflexes Using High-Bandwidth Sensing and Actuation](https://arxiv.org/html/2209.11367v2) (ICRA 2023). Reproduced under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Select a figure to open the original. Figures 2 and 3 use PNG previews.
 
-<iframe src="https://arxiv.org/pdf/2209.11367" title="Towards Robust Autonomous Grasping with Reflexes" width="100%" height="650" loading="lazy"></iframe>
+<a href="{{ site.baseurl }}/assets/papers/2209.11367.pdf" download>Download the paper (PDF, 17 MB)</a> · [Open PDF]({{ site.baseurl }}/assets/papers/2209.11367.pdf) · [arXiv](https://arxiv.org/abs/2209.11367)
 
-[Open or download the paper (PDF)](https://arxiv.org/pdf/2209.11367)
+<iframe src="{{ site.baseurl }}/assets/papers/2209.11367.pdf" title="Towards Robust Autonomous Grasping with Reflexes" width="100%" height="650" loading="lazy"></iframe>
 
-
-- [Towards Robust Autonomous Grasping with Reflexes Using High-Bandwidth Sensing and Actuation (ICRA 2023)](https://arxiv.org/abs/2209.11367) — [PDF](https://arxiv.org/pdf/2209.11367)
 - [Design of a Multimodal Fingertip Sensor for Dynamic Manipulation (ICRA 2023)](https://arxiv.org/abs/2209.11368) — [PDF](https://arxiv.org/pdf/2209.11368)
 - [MIT News: Speedy robo-gripper reflexively organizes cluttered spaces](https://news.mit.edu/2023/speedy-robo-gripper-reflexively-organizes-spaces-0427)
 - [Andrew SaLoutos's project page](https://andrewsaloutos.com/publications/)
