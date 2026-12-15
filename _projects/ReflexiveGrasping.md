@@ -36,7 +36,7 @@ The spherical design was developed to increase the sensing area compared to the 
 <img src="/website/assets/images/43Sphere1.JPG" alt="Spherical sensor prototype" width="650"/>
 <img src="/website/assets/images/43Sphere3.jpg" alt="Spherical sensor development" width="650"/>
 
-For more details on the design iterations and troubleshooting, see my [Fingertip Sensor project]({{ site.baseurl }}/projects/FingertipSensor.html).
+For more details on the design iterations and troubleshooting, see my [Fingertip Sensor project]({{ site.baseurl }}/projects/FingertipSensor/).
 
 Below is a demo of the finger maintaining a contact force of 3 newtons while following a moving object.
 
