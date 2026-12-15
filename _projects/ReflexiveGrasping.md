@@ -70,7 +70,7 @@ In the autonomous shelf clearing experiment, the robot completed 106 of 117 pick
 
 Below is the paper we published at ICRA 2023. The figures above are from the paper by Andrew SaLoutos et al. ([arXiv](https://arxiv.org/abs/2209.11367)).
 
-<iframe src="https://docs.google.com/gview?embedded=true&amp;url=https%3A%2F%2Fmenglongguo.github.io%2Fwebsite%2Fassets%2Fpapers%2F2209.11367.pdf" title="ICRA 2023 paper" width="100%" height="650" style="border:0;"></iframe>
+<iframe src="https://drive.google.com/file/d/130W7UxSLNeTrtuTU2aINCCLzJ4axxrhU/preview"></iframe>
 
 [Download Paper (PDF)]({{ site.baseurl }}/assets/papers/2209.11367.pdf)
 
