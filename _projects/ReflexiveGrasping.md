@@ -7,7 +7,7 @@ type: research
 
 Alongside my main research project (the Robotic Hand), I worked with Andrew SaLoutos, Hongmin Kim, and Elijah Stanger-Jones under Professor Sangbae Kim at MIT's [Biomimetic Robotics Lab](https://biomimetics.mit.edu/).
 The motivation of the project was to use high-frequency sensing and actuation to make robotic grasping more robust in cluttered environments.
-I helped design the robotic hand and develop its reflex strategy for grasping. My main focus was designing, building, and integrating the fingertip sensor and training its sensing model.
+My main focus was designing, building, and integrating the fingertip sensor and training its sensing model. I also helped design the robotic hand and develop its reflex strategy for grasping.
 
 <a href="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-1.png"><img src="{{ site.baseurl }}/assets/images/reflexive-grasping/figure-1.png" alt="Figure 1. The arm and gripper picking up an apple and approaching a cluttered shelf." width="650" style="max-width: 100%; height: auto;"/></a>
 
